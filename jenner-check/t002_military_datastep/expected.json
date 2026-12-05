@@ -1,0 +1,20 @@
+{
+  "_captured_at": "2026-12-05T07:13:11.394559Z",
+  "_captured_run_id": "r_5466c50022df404580717381ea925143",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set HW.MILITARY has 11 observations and 5 variables.",
+    "NOTE: PROC PRINT data=HW.MILITARY",
+    "NOTE: There were 11 observations read from the data set HW.MILITARY.",
+    "NOTE: PROC PRINT elapsed:"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

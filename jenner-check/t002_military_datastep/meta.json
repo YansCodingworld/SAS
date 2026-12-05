@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_military_datastep",
+  "source_file": "Basic ideas of SAS.sas",
+  "source_blob_sha": "54fcb42f2f9717abd899af935c8408e1bb212a2b",
+  "source_commit": "a139daa5870e9e30036adcaa75c1542fd2023bbd",
+  "notes": "Sections 3.a-3.d: multi-output DATA step, running totals, BY-group totals; hw.military stood in by 11 inline rows sorted by State; PROC CONTENTS kept."
+}

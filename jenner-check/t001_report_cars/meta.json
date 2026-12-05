@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_report_cars",
+  "source_file": "Basic ideas of SAS.sas",
+  "source_blob_sha": "54fcb42f2f9717abd899af935c8408e1bb212a2b",
+  "source_commit": "a139daa5870e9e30036adcaa75c1542fd2023bbd",
+  "notes": "Sections 1.a/1.b: PROC FORMAT + two PROC REPORT runs; hw.cars stood in by sashelp.cars; libname/ods paths made relative."
+}
