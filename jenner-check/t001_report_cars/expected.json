@@ -1,0 +1,20 @@
+{
+  "_captured_at": "2026-12-05T07:13:11.394168Z",
+  "_captured_run_id": "r_3b41c0f142654f7bb38dbadad3771be3",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: There were 100 observations read from the data set SASHELP.CARS.",
+    "NOTE: The data set HW.CARS has 100 observations and 15 variables.",
+    "NOTE: PROC FORMAT library=WORK",
+    "NOTE: PROC REPORT data=HW.CARS"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

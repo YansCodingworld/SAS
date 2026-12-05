@@ -1,0 +1,42 @@
+                                                   The Jenner System              07:13 Saturday, December 5, 2026     1
+
+                                           Obs    Dest    Revenue    Boarded
+
+                                             1    LON      52000       310
+                                             2    LON      48000       290
+                                             3    PAR      31000       200
+                                             4    PAR      36000       230
+                                             5    FRA      28000       180
+                                             6    FRA      33000       210
+                                             7    ROM      25000       150
+                                             8    ROM      29000       175
+                                             9    MAD      22000       120
+                                            10    MAD      26000       160
+                                            11    LON      55000       335
+                                            12    PAR      30000       195
+
+
+                                                   The Jenner System              07:13 Saturday, December 5, 2026     2
+
+PROC GPLOT Output
+Data: DATA1.LAGUARDIA
+
+Variables: Dest, Revenue, Boarded
+
+      Dest     Revenue     Boarded
+----------  ----------  ----------
+       LON       52000         310
+       LON       48000         290
+       PAR       31000         200
+       PAR       36000         230
+       FRA       28000         180
+       FRA       33000         210
+       ROM       25000         150
+       ROM       29000         175
+       MAD       22000         120
+       MAD       26000         160
+       LON       55000         335
+       PAR       30000         195
+
+Revenue: N=12, Min=22000, Max=55000, Mean=34583.3333, Sum=415000
+Boarded: N=12, Min=120, Max=335, Mean=212.9167, Sum=2555

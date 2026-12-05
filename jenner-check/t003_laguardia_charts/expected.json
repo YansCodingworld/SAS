@@ -1,0 +1,20 @@
+{
+  "_captured_at": "2026-12-05T07:13:11.394836Z",
+  "_captured_run_id": "r_024bd2828e354d178a82b1f690d69bd8",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set DATA1.LAGUARDIA has 12 observations and 3 variables.",
+    "NOTE: PROC PRINT data=DATA1.LAGUARDIA",
+    "NOTE: There were 12 observations read from the data set DATA1.LAGUARDIA.",
+    "NOTE: PROC PRINT elapsed:"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_laguardia_charts",
+  "source_file": "Basic ideas of SAS.sas",
+  "source_blob_sha": "54fcb42f2f9717abd899af935c8408e1bb212a2b",
+  "source_commit": "a139daa5870e9e30036adcaa75c1542fd2023bbd",
+  "notes": "Sections 2.a-2.c minus the pie chart: PROC PRINT, hbar GCHART and GPLOT with regression; data1.laguardia stood in by 12 inline rows."
+}

@@ -1,0 +1,71 @@
+1          options obs=100; /* cap input rows for the captured run */
+NOTE: Option OBS changed to 100.
+2          /* stand-in for the author's hw.cars table */
+3          libname hw '.';
+NOTE: Library HW assigned path=..
+4          data hw.cars; set sashelp.cars; run;
+NOTE: DATA HW.CARS
+
+NOTE: SASHELP.CARS is a stand-in: its values are generated, not the documented 2004 model-year data.
+
+NOTE: There were 100 observations read from the data set SASHELP.CARS.
+NOTE: The data set HW.CARS has 100 observations and 15 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+5
+6          /*1.a*/
+7          libname hw '.';
+NOTE: Library HW assigned path=..
+8          proc format;
+9          	value sizefmt
+10         	low-<2='Less than 2.0 L'
+11         	2-4  ='Between 2.0 and 4.0 L'
+12         	4<-high='More than 4.0 L';
+13
+14         ods listing file='cars1.lst';
+15         proc report data=hw.cars;
+NOTE: PROC FORMAT library=WORK
+
+NOTE: FORMAT sizefmt defined (3 ranges).
+16         title 'List Report of Vehicle Prices';
+17         options pageno=1;
+18         column MSRP Type EngineSize;
+19         define Type / width=10 'Type of Vehicle';
+20         define EngineSize / format=sizefmt. width=22;
+21         define MSRP / format=dollar8.0 width=25 'Manufacture‘s
+22         										Suggested Retail Price';
+23         run;
+NOTE: PROC REPORT data=HW.CARS
+
+
+NOTE: There were 100 observations read from the data set HW.CARS.
+NOTE: PROC REPORT elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+24         ods listing close;
+25
+26         /*1.b*/
+27         ods listing file='cars2.lst';
+28
+29         proc report data=hw.cars headline;
+30         title 'Summary Report of Vehicle Prices';
+31         options pageno=1;
+32         column MSRP Type EngineSize;
+33         define Type / group width=10 'Type of Vehicle';
+34         define EngineSize / group format=sizefmt. width=22;
+35         define MSRP/ mean format=dollar8.0 width=25 'Manufacture‘s
+36         											Suggested Retail Price';
+37         break after Type / summarize ol dul;
+38         rbreak after / summarize dol;
+39         run;
+NOTE: PROC REPORT data=HW.CARS
+
+
+NOTE: There were 100 observations read from the data set HW.CARS.
+NOTE: PROC REPORT elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+40
+41         ods listing close;
+42

@@ -1,0 +1,240 @@
+                                                   The Jenner System              07:13 Saturday, December 5, 2026     1
+
+                               Obs    Type         Code    State    Airport        Awards
+
+                                 1    Air Force    AF01     CA      Edwards           5
+                                 2    Air Force    AF02     CA      Travis            3
+                                 3    Marines      MR02     CA      Pendleton         3
+                                 4    Naval        NV02     CA      SanDiego          5
+                                 5    Naval        NV03     FL      Pensacola         2
+                                 6    Army         AR02     GA      FortBenning       6
+                                 7    Army         AR03     NC      FortBragg         2
+                                 8    Marines      MR01     NC      Lejeune           1
+                                 9    Air Force    AF03     TX      Lackland          7
+                                10    Army         AR01     TX      FortHood          4
+                                11    Naval        NV01     VA      Norfolk           8
+
+
+                                                   The Jenner System              07:13 Saturday, December 5, 2026     2
+
+                                                 The CONTENTS Procedure
+
+                          Data Set Name        HW.MILITARY            Observations          11
+                          Member Type          DATA                   Variables             5
+                          Engine               PARQUET                Indexes               0
+                          Created              12/05/2026 07:13:01    Deleted Observations  0
+                          Last Modified        12/05/2026 07:13:01    Compressed            NO
+                          Protection                                  Sorted                NO
+                          Data Set Type
+                          Label
+                          Encoding             utf-8  Unicode (UTF-8)
+
+
+                                           Engine/Host Dependent Information
+
+                                        Filename           ././military.parquet
+                                        Release Created    1.5.135
+                                        Host Created       LINUX
+                                        Inode Number       14867327
+                                        Access Permission  rw-r--r--
+                                        File Size (bytes)  4386
+
+
+                                      Alphabetic List of Variables and Attributes
+
+                                              #    Variable    Type    Len
+
+                                              4    Airport     Char     20
+                                              5    Awards      Num       8
+                                              2    Code        Char      4
+                                              3    State       Char      2
+                                              1    Type        Char     10
+
+
+                                                   The Jenner System              07:13 Saturday, December 5, 2026     3
+
+                                                 The CONTENTS Procedure
+
+                          Data Set Name        WORK.AIRFORCE          Observations          3
+                          Member Type          DATA                   Variables             4
+                          Engine               PARQUET                Indexes               0
+                          Created              12/05/2026 07:13:02    Deleted Observations  0
+                          Last Modified        12/05/2026 07:13:02    Compressed            NO
+                          Protection                                  Sorted                NO
+                          Data Set Type
+                          Label
+                          Encoding             utf-8  Unicode (UTF-8)
+
+
+                                             Engine/Host Dependent Information
+
+Filename           /tmp/work/r_5466c50022df404580717381ea925143/work/70d2eb52-6e6c-4e0a-a118-6b0998bf5860/airforce.parquet
+Release Created    1.5.135
+Host Created       LINUX
+Inode Number       14867328
+Access Permission  rw-r--r--
+File Size (bytes)  3556
+
+
+                                      Alphabetic List of Variables and Attributes
+
+                                              #    Variable    Type    Len
+
+                                              4    Airport     Char     20
+                                              2    Code        Char      4
+                                              3    State       Char      2
+                                              1    Type        Char     10
+
+
+                                                   The Jenner System              07:13 Saturday, December 5, 2026     4
+
+                                                 The CONTENTS Procedure
+
+                          Data Set Name        WORK.ARMY              Observations          3
+                          Member Type          DATA                   Variables             4
+                          Engine               PARQUET                Indexes               0
+                          Created              12/05/2026 07:13:02    Deleted Observations  0
+                          Last Modified        12/05/2026 07:13:02    Compressed            NO
+                          Protection                                  Sorted                NO
+                          Data Set Type
+                          Label
+                          Encoding             utf-8  Unicode (UTF-8)
+
+
+                                            Engine/Host Dependent Information
+
+ Filename           /tmp/work/r_5466c50022df404580717381ea925143/work/70d2eb52-6e6c-4e0a-a118-6b0998bf5860/army.parquet
+ Release Created    1.5.135
+ Host Created       LINUX
+ Inode Number       14867329
+ Access Permission  rw-r--r--
+ File Size (bytes)  3405
+
+
+                                      Alphabetic List of Variables and Attributes
+
+                                              #    Variable    Type    Len
+
+                                              4    Awards      Num       8
+                                              2    Code        Char      4
+                                              3    State       Char      2
+                                              1    Type        Char     10
+
+
+                                                   The Jenner System              07:13 Saturday, December 5, 2026     5
+
+                                                 The CONTENTS Procedure
+
+                          Data Set Name        WORK.MARINES           Observations          2
+                          Member Type          DATA                   Variables             2
+                          Engine               PARQUET                Indexes               0
+                          Created              12/05/2026 07:13:02    Deleted Observations  0
+                          Last Modified        12/05/2026 07:13:02    Compressed            NO
+                          Protection                                  Sorted                NO
+                          Data Set Type
+                          Label
+                          Encoding             utf-8  Unicode (UTF-8)
+
+
+                                            Engine/Host Dependent Information
+
+Filename           /tmp/work/r_5466c50022df404580717381ea925143/work/70d2eb52-6e6c-4e0a-a118-6b0998bf5860/marines.parquet
+Release Created    1.5.135
+Host Created       LINUX
+Inode Number       14867330
+Access Permission  rw-r--r--
+File Size (bytes)  2018
+
+
+                                      Alphabetic List of Variables and Attributes
+
+                                              #    Variable    Type    Len
+
+                                              1    Code        Char      4
+                                              2    State       Char      2
+
+
+                                                   The Jenner System              07:13 Saturday, December 5, 2026     6
+
+                                                 The CONTENTS Procedure
+
+                          Data Set Name        WORK.NAVAL             Observations          3
+                          Member Type          DATA                   Variables             5
+                          Engine               PARQUET                Indexes               0
+                          Created              12/05/2026 07:13:02    Deleted Observations  0
+                          Last Modified        12/05/2026 07:13:02    Compressed            NO
+                          Protection                                  Sorted                NO
+                          Data Set Type
+                          Label
+                          Encoding             utf-8  Unicode (UTF-8)
+
+
+                                           Engine/Host Dependent Information
+
+Filename           /tmp/work/r_5466c50022df404580717381ea925143/work/70d2eb52-6e6c-4e0a-a118-6b0998bf5860/naval.parquet
+Release Created    1.5.135
+Host Created       LINUX
+Inode Number       14867331
+Access Permission  rw-r--r--
+File Size (bytes)  4186
+
+
+                                      Alphabetic List of Variables and Attributes
+
+                                              #    Variable    Type    Len
+
+                                              4    Airport     Char     20
+                                              5    Awards      Num       8
+                                              2    Code        Char      4
+                                              3    State       Char      2
+                                              1    Type        Char     10
+
+
+                                                   The Jenner System              07:13 Saturday, December 5, 2026     7
+
+                                                                                        Awards
+                          Obs    Type         Code    State    Airport        Awards      RT
+
+                            1    Air Force    AF01     CA      Edwards           5         5
+                            2    Air Force    AF02     CA      Travis            3         8
+                            3    Marines      MR02     CA      Pendleton         3        11
+                            4    Naval        NV02     CA      SanDiego          5        16
+                            5    Naval        NV03     FL      Pensacola         2        18
+                            6    Army         AR02     GA      FortBenning       6        24
+                            7    Army         AR03     NC      FortBragg         2        26
+                            8    Marines      MR01     NC      Lejeune           1        27
+                            9    Air Force    AF03     TX      Lackland          7        34
+                           10    Army         AR01     TX      FortHood          4        38
+                           11    Naval        NV01     VA      Norfolk           8        46
+
+
+                                                   The Jenner System              07:13 Saturday, December 5, 2026     8
+
+                                                                                        Awards
+                          Obs    Type         Code    State    Airport        Awards      RT
+
+                            1    Air Force    AF01     CA      Edwards           5         5
+                            2    Air Force    AF02     CA      Travis            3         8
+                            3    Marines      MR02     CA      Pendleton         3        11
+                            4    Naval        NV02     CA      SanDiego          5        16
+                            5    Naval        NV03     FL      Pensacola         2        18
+                            6    Army         AR02     GA      FortBenning       6        24
+                            7    Army         AR03     NC      FortBragg         2        26
+                            8    Marines      MR01     NC      Lejeune           1        27
+                            9    Air Force    AF03     TX      Lackland          7        34
+                           10    Army         AR01     TX      FortHood          4        38
+                           11    Naval        NV01     VA      Norfolk           8        46
+
+
+                                                   The Jenner System              07:13 Saturday, December 5, 2026     9
+
+                                                                  Total
+                                                 Obs    State    Awards
+
+                                                  1      CA        16
+                                                  2      FL         2
+                                                  3      GA         6
+                                                  4      NC         3
+                                                  5      TX        11
+                                                  6      VA         8
+

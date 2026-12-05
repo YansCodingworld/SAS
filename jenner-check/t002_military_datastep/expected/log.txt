@@ -1,0 +1,164 @@
+1          options obs=100; /* cap input rows for the captured run */
+NOTE: Option OBS changed to 100.
+2          /* stand-in for the author's hw.military table */
+3          libname hw '.';
+NOTE: Library HW assigned path=..
+4          data hw.military;
+5            length Type $10 Code $4 State $2 Airport $20;
+6            input Type & $10. Code $ State $ Airport $ Awards;
+7            datalines;
+19         ;
+20         run;
+NOTE: DATA HW.MILITARY
+
+NOTE: Processing inline DATALINES (11 lines)
+
+NOTE: The data set HW.MILITARY has 11 observations and 5 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+21
+22         libname hw ".";
+NOTE: Library HW assigned path=..
+23         /*3.a*/
+24         proc print data=hw.military;
+25         run;
+NOTE: PROC PRINT data=HW.MILITARY
+
+
+NOTE: There were 11 observations read from the data set HW.MILITARY.
+NOTE: PROC PRINT elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+26         Data Airforce(keep= type code state airport)
+27         	 Army (drop=airport)
+28         	 Marines(keep=code state)
+29         	 Naval;
+30         	 set hw.military;
+31         if Type='Air Force' then output Airforce;
+32         else if Type='Army' then output Army;
+33         else if Type='Marines' then output Marines;
+34         else if Type='Naval' then output Naval;
+35         run;
+NOTE: DATA WORK.AIRFORCE WORK.ARMY WORK.MARINES WORK.NAVAL
+
+NOTE: Multi-output DATA step splits stream into: Airforce Army Marines Naval
+
+NOTE: There were 11 observations read from the data set HW.MILITARY.
+NOTE: The data set WORK.AIRFORCE has 3 observations and 4 variables.
+NOTE: The data set WORK.ARMY has 3 observations and 4 variables.
+NOTE: The data set WORK.MARINES has 2 observations and 2 variables.
+NOTE: The data set WORK.NAVAL has 3 observations and 5 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+36
+37         /*3.b*/
+38         proc contents data=hw.military;
+39         run;
+NOTE: PROC CONTENTS data=HW.MILITARY
+
+40         proc contents data=airforce;
+41         run;
+NOTE: PROC CONTENTS data=WORK.AIRFORCE
+
+42         proc contents data=army;
+43         run;
+NOTE: PROC CONTENTS data=WORK.ARMY
+
+44         proc contents data=marines;
+45         run;
+NOTE: PROC CONTENTS data=WORK.MARINES
+
+46         proc contents data=naval;
+47         run;
+NOTE: PROC CONTENTS data=WORK.NAVAL
+
+48         /*There are 137 observations in Military data set.;
+49           There are 64 observations in  dataset Airforce.;
+50           There are 41 observations in  dataset Army;
+51           There are 4 observations in dataset Marine;
+52           There are 28 observations in dataset Naval;
+53         */
+54         /*3.c*/
+55         Data m1;
+56         Set hw.military;
+57         AwardsRT+Awards;
+58         Run;
+NOTE: DATA WORK.M1
+
+
+NOTE: There were 11 observations read from the data set HW.MILITARY.
+NOTE: The data set WORK.M1 has 11 observations and 6 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+59         Proc print data=m1;
+60         Run;
+NOTE: PROC PRINT data=WORK.M1
+
+
+NOTE: There were 11 observations read from the data set WORK.M1.
+NOTE: PROC PRINT elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+61
+62         Data m2;
+63         Set hw.military;
+64         AwardsRT=sum(AwardsRT,Awards);
+65         Retain;
+66         Run;
+NOTE: DATA WORK.M2
+
+
+NOTE: There were 11 observations read from the data set HW.MILITARY.
+NOTE: The data set WORK.M2 has 11 observations and 6 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+67         Proc print data=m2;
+68         Run;
+NOTE: PROC PRINT data=WORK.M2
+
+
+NOTE: There were 11 observations read from the data set WORK.M2.
+NOTE: PROC PRINT elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+69
+70         /*3.d*/
+71         Proc sort data=hw.military out=militarysorted;
+72         By state;
+73         Run;
+NOTE: PROC SORT data=HW.MILITARY
+
+NOTE: There were 11 observations read from the data set HW.MILITARY.
+NOTE: The data set WORK.MILITARYSORTED has 11 observations and 5 variables.
+NOTE: PROC SORT statement used.
+74         data m3;
+75         set hw.military;
+76         by State;
+77         if First.State then TotalAwards=0;
+78         TotalAwards+Awards;
+79         if Last.State;
+80         keep State TotalAwards;
+81         run;
+NOTE: DATA WORK.M3
+
+
+NOTE: There were 11 observations read from the data set HW.MILITARY.
+NOTE: The data set WORK.M3 has 6 observations and 2 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+82         proc print data=m3;
+83         run;
+NOTE: PROC PRINT data=WORK.M3
+
+
+NOTE: There were 6 observations read from the data set WORK.M3.
+NOTE: PROC PRINT elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+84
+85
